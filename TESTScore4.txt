@@ -1,0 +1,26 @@
+
+austr                2nd innings                                  R     B    4    6
+Michael Di Venuto    b Mark Waugh                                 0     1    0    0
+Mark Waugh           st wk  b Adam Gilchrist â€                   0     1    0    0
+Greg Blewett         b Mark Waugh                                 0     1    0    0
+Steve Waugh (c)      lbw  b Mark Waugh                            0     1    0    0
+Michael Bevan        st wk  b Mark Waugh                          4     2    1    0
+Adam Gilchrist â€    b Mark Waugh                                 0     1    0    0
+Ian Harvey           not out                                      0     0    0    0
+Paul Reiffel         b Adam Gilchrist â€                          0     1    0    0
+Shane Warne          c and b Adam Gilchrist â€                    0     1    0    0
+Andy Bichel          c Greg Blewett b Adam Gilchrist â€           0     1    0    0
+Glenn McGrath        b Adam Gilchrist â€                          0     1    0    0
+Extras:                                                           0
+Total                (all out 1.5 overs)                          4
+
+FOW: 1-0 (Michael Di Venuto, 0.1 ov), 2-0 (Greg Blewett, 0.2 ov),
+     3-0 (Steve Waugh (c), 0.3 ov), 4-4 (Michael Bevan, 0.5 ov),
+     5-4 (Adam Gilchrist â€, 0.6 ov), 6-4 (Mark Waugh, 1.1 ov),
+     7-4 (Paul Reiffel, 1.2 ov), 8-4 (Shane Warne, 1.3 ov),
+     9-4 (Andy Bichel, 1.4 ov), 10-4 (Glenn McGrath, 1.5 ov).
+
+Bowling                  O     M     R     W
+
+Mark Waugh               1     0     4     5
+Adam Gilchrist â€      0.5     0     0     5

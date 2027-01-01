@@ -1,0 +1,104 @@
+ 
+Au v Australia A
+
+
+ 
+Result: 
+ 
+Toss: 
+Umpires: 
+TV Umpire: 
+Match Referee: 
+Man of the Match: 
+ 
+Au Players:
+    Michael Di Venuto, Mark Waugh, Greg Blewett, Steve Waugh (c),
+    Michael Bevan, Adam Gilchrist â€, Ian Harvey, Paul Reiffel,
+ 
+Australia A Players:
+    IJ Harvey, ML Hayden, *DS Lehmann, +AC Gilchrist,
+    S Young, GB Hogg, CJ McDermott, MS Kasprowicz,
+ 
+Au Run Rate: 
+Australia A Run Rate: 
+Required Run Rate: 
+ 
+
+australia            innings                                      R     B    4    8
+*MJ Di Venuto        lbw  b MS Kasprowicz                        11     1    0    0
++RJ Campbell         lbw  b CJ McDermott                         20     1    0    0
+DR Martyn            b CJ McDermott                               0     1    0    0
+A Symonds            c +AC Gilchrist b CJ McDermott               0     1    0    0
+IJ Harvey            c and b CJ McDermott                         0     1    0    0
+J Cox                b CJ McDermott                               0     1    0    0
+DJ Saker             c IJ Harvey b CJ McDermott                   0     1    0    0
+AC Dale              b MS Kasprowicz                              0     1    0    0
+Extras:              (w 57, nb 57)                              114
+Total                (all out 1.2 overs)                        147
+
+FOW: 1-147 (+RJ Campbell, 0.1 ov), 2-147 (DR Martyn, 0.2 ov),
+     3-147 (A Symonds, 0.3 ov), 4-147 (IJ Harvey, 0.4 ov),
+     5-147 (J Cox, 0.5 ov), 6-147 (DJ Saker, 0.6 ov),
+     7-147 (*MJ Di Venuto, 1.1 ov), 8-147 (AC Dale, 1.2 ov).
+
+Bowling                  O     M     R     W
+
+CJ McDermott             1     0   143     6 (9nb, 6w)
+MS Kasprowicz          0.2     0     0     2
+
+australia            innings                                      R     B    4    8
+*MJ Di Venuto        not out                                      0     0    0    0
++RJ Campbell         not out                                      0     0    0    0
+Extras:              (w 57, nb 40)                               97
+Total                (0 wickets, 0.0 overs)                      97
+
+DNB: DR Martyn, A Symonds, IJ Harvey, J Cox, DJ Saker,
+     AC Dale.
+
+Bowling                  O     M     R     W
+
++AC Gilchrist            0     0    97     0 (5nb, 6w)
+ 
+ 
+ 
+Ball by Ball update:
+ 
+0.0 +AC Gilchrist to +RJ Campbell, (noball) eight runs
+0.0 +AC Gilchrist to +RJ Campbell, (noball) five runs
+0.0 +AC Gilchrist to +RJ Campbell, wide: ten runs
+0.0 +AC Gilchrist to +RJ Campbell, wide: seven runs
+0.0 +AC Gilchrist to +RJ Campbell, wide: six runs
+
+ 
+ 
+ 
+ 
+_________________________________________
+ 
+Au Innings
+ 
+1.2 MS Kasprowicz to AC Dale, OUT:
+      AC Dale b MS Kasprowicz 0 (1)
+
+End of over 1 (147 runs) australia 147/6 (RR: 147.0)
+0.6 CJ McDermott to DJ Saker, OUT:
+      DJ Saker c IJ Harvey b CJ McDermott 0 (1)
+0.5 CJ McDermott to J Cox, OUT:
+      J Cox b CJ McDermott 0 (1)
+0.4 CJ McDermott to IJ Harvey, OUT:
+      IJ Harvey c and b CJ McDermott 0 (1)
+0.3 CJ McDermott to A Symonds, OUT:
+      A Symonds c +AC Gilchrist b CJ McDermott 0 (1)
+0.2 CJ McDermott to DR Martyn, OUT:
+      DR Martyn b CJ McDermott 0 (1)
+0.1 CJ McDermott to +RJ Campbell, OUT:
+      +RJ Campbell lbw  b CJ McDermott 20 (1)
+0.0 CJ McDermott to +RJ Campbell, (noball) eight runs
+0.0 CJ McDermott to +RJ Campbell, (noball) ten runs
+0.0 CJ McDermott to +RJ Campbell, (noball) nine runs
+0.0 CJ McDermott to +RJ Campbell, (noball) eight runs
+0.0 CJ McDermott to +RJ Campbell, (noball) five runs
+0.0 CJ McDermott to +RJ Campbell, wide: ten runs
+0.0 CJ McDermott to +RJ Campbell, wide: seven runs
+0.0 CJ McDermott to +RJ Campbell, wide: six runs
+

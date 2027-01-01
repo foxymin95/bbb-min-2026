@@ -1,0 +1,256 @@
+ 
+Australia v Australia
+ 
+ 
+ 
+Result:  
+ 
+Toss:  
+Umpires:  
+TV Umpire:  
+Match Referee:  
+Man of the Match:  
+ 
+Australia Players:
+    Michael Di Venuto, Mark Waugh, Greg Blewett, Steve Waugh (c), Michael Bevan, Adam Gilchrist â€,
+    Ian Harvey, Paul Reiffel, Shane Warne, Andy Bichel, Glenn McGrath.
+ 
+Australia Players:
+    Michael Di Venuto, Mark Waugh, Greg Blewett, Steve Waugh (c), Michael Bevan, Adam Gilchrist â€,
+    Ian Harvey, Paul Reiffel, Shane Warne, Andy Bichel, Glenn McGrath.
+ 
+Close of Play:
+Day 1:
+Day 2:
+Day 3:
+Day 4:
+ 
+
+austr                1st innings                                  R     B    4    6
+Michael Di Venuto    lbw  b Javagal Srinath                       0     1    0    0
+Mark Waugh           not out                                      5     1    0    0
+Greg Blewett         c Venkatesh Prasad b Javagal Srinath         0     1    0    0
+Steve Waugh (c)      c and b Javagal Srinath                      0     1    0    0
+Michael Bevan        c and b Javagal Srinath                      0     1    0    0
+Adam Gilchrist â€    b Javagal Srinath                            0     1    0    0
+Ian Harvey           b Javagal Srinath                            0     1    0    0
+Paul Reiffel         c Ajay Jadeja b Robin Singh                  0     1    0    0
+Shane Warne          b Robin Singh                                0     1    0    0
+Andy Bichel          b Robin Singh                                0     1    0    0
+Glenn McGrath        lbw  b Robin Singh                           0     1    0    0
+Extras:                                                           0
+Total                (all out 1.5 overs)                          5
+
+FOW: 1-0 (Michael Di Venuto, 0.1 ov), 2-0 (Greg Blewett, 0.2 ov),
+     3-0 (Steve Waugh (c), 0.3 ov), 4-0 (Michael Bevan, 0.4 ov),
+     5-0 (Adam Gilchrist â€, 0.5 ov), 6-0 (Ian Harvey, 0.6 ov),
+     7-5 (Paul Reiffel, 1.2 ov), 8-5 (Shane Warne, 1.3 ov),
+     9-5 (Andy Bichel, 1.4 ov), 10-5 (Glenn McGrath, 1.5 ov).
+
+Bowling                  O     M     R     W
+
+Javagal Srinath          1     1     0     6
+Robin Singh            0.5     0     5     4
+
+austr                1st innings                                  R     B    4    6
+Michael Di Venuto    c Ajay Jadeja b Nayan Mongia â€              0     1    0    0
+Mark Waugh           c Anil Kumble b Robin Singh                  0     1    0    0
+Greg Blewett         c wk  b Nayan Mongia â€                      0     1    0    0
+Steve Waugh (c)      c Sunil Joshi b Nayan Mongia â€              0     1    0    0
+Michael Bevan        c Venkatesh Prasad b Nayan Mongia â€         0     1    0    0
+Adam Gilchrist â€    lbw  b Nayan Mongia â€                       0     1    0    0
+Ian Harvey           c Javagal Srinath b Nayan Mongia â€          0     1    0    0
+Paul Reiffel         c wk  b Robin Singh                          0     1    0    0
+Shane Warne          not out                                      5     1    0    0
+Andy Bichel          c Sachin Tendulkar (c) b Robin Singh         0     1    0    0
+Glenn McGrath        lbw  b Robin Singh                           0     1    0    0
+Extras:                                                           0
+Total                (all out 1.5 overs)                          5
+
+FOW: 1-0 (Michael Di Venuto, 0.1 ov), 2-0 (Greg Blewett, 0.2 ov),
+     3-0 (Steve Waugh (c), 0.3 ov), 4-0 (Michael Bevan, 0.4 ov),
+     5-0 (Adam Gilchrist â€, 0.5 ov), 6-0 (Ian Harvey, 0.6 ov),
+     7-0 (Mark Waugh, 1.1 ov), 8-5 (Paul Reiffel, 1.3 ov),
+     9-5 (Andy Bichel, 1.4 ov), 10-5 (Glenn McGrath, 1.5 ov).
+
+Bowling                  O     M     R     W
+
+Nayan Mongia â€          1     1     0     6
+Robin Singh            0.5     0     5     4
+
+austr                2nd innings                                  R     B    4    6
+Michael Di Venuto    c Sunil Joshi b Ajay Jadeja                  0     1    0    0
+Mark Waugh           lbw  b Ajay Jadeja                           0     1    0    0
+Greg Blewett         c Javagal Srinath b Ajay Jadeja              0     1    0    0
+Steve Waugh (c)      lbw  b Javagal Srinath                       5     2    0    0
+Michael Bevan        c wk  b Ajay Jadeja                          0     1    0    0
+Adam Gilchrist â€    b Ajay Jadeja                                0     1    0    0
+Ian Harvey           not out                                      0     0    0    0
+Paul Reiffel         lbw  b Javagal Srinath                       0     1    0    0
+Shane Warne          lbw  b Javagal Srinath                       0     1    0    0
+Andy Bichel          lbw  b Javagal Srinath                       0     1    0    0
+Glenn McGrath        lbw  b Javagal Srinath                       0     1    0    0
+Extras:                                                           0
+Total                (all out 1.5 overs)                          5
+
+FOW: 1-0 (Michael Di Venuto, 0.1 ov), 2-0 (Greg Blewett, 0.2 ov),
+     3-5 (Mark Waugh, 0.4 ov), 4-5 (Michael Bevan, 0.5 ov),
+     5-5 (Adam Gilchrist â€, 0.6 ov), 6-5 (Steve Waugh (c), 1.1 ov),
+     7-5 (Paul Reiffel, 1.2 ov), 8-5 (Shane Warne, 1.3 ov),
+     9-5 (Andy Bichel, 1.4 ov), 10-5 (Glenn McGrath, 1.5 ov).
+
+Bowling                  O     M     R     W
+
+Ajay Jadeja              1     0     5     5
+Javagal Srinath        0.5     0     0     5
+
+austr                2nd innings                                  R     B    4    6
+Michael Di Venuto    b Mark Waugh                                 0     1    0    0
+Mark Waugh           st wk  b Adam Gilchrist â€                   0     1    0    0
+Greg Blewett         b Mark Waugh                                 0     1    0    0
+Steve Waugh (c)      lbw  b Mark Waugh                            0     1    0    0
+Michael Bevan        st wk  b Mark Waugh                          4     2    1    0
+Adam Gilchrist â€    b Mark Waugh                                 0     1    0    0
+Ian Harvey           not out                                      0     0    0    0
+Paul Reiffel         b Adam Gilchrist â€                          0     1    0    0
+Shane Warne          c and b Adam Gilchrist â€                    0     1    0    0
+Andy Bichel          c Greg Blewett b Adam Gilchrist â€           0     1    0    0
+Glenn McGrath        b Adam Gilchrist â€                          0     1    0    0
+Extras:                                                           0
+Total                (all out 1.5 overs)                          4
+
+FOW: 1-0 (Michael Di Venuto, 0.1 ov), 2-0 (Greg Blewett, 0.2 ov),
+     3-0 (Steve Waugh (c), 0.3 ov), 4-4 (Michael Bevan, 0.5 ov),
+     5-4 (Adam Gilchrist â€, 0.6 ov), 6-4 (Mark Waugh, 1.1 ov),
+     7-4 (Paul Reiffel, 1.2 ov), 8-4 (Shane Warne, 1.3 ov),
+     9-4 (Andy Bichel, 1.4 ov), 10-4 (Glenn McGrath, 1.5 ov).
+
+Bowling                  O     M     R     W
+
+Mark Waugh               1     0     4     5
+Adam Gilchrist â€      0.5     0     0     5
+ 
+ 
+ 
+Ball by Ball update:
+ 
+  1.5 Adam Gilchrist â€ to Glenn McGrath, OUT:
+        Glenn McGrath b Adam Gilchrist â€ 0 (1)
+  1.4 Adam Gilchrist â€ to Andy Bichel, OUT:
+        Andy Bichel c Greg Blewett b Adam Gilchrist â€ 0 (1)
+  1.3 Adam Gilchrist â€ to Shane Warne, OUT:
+        Shane Warne c and b Adam Gilchrist â€ 0 (1)
+  1.2 Adam Gilchrist â€ to Paul Reiffel, OUT:
+        Paul Reiffel b Adam Gilchrist â€ 0 (1)
+  1.1 Adam Gilchrist â€ to Mark Waugh, OUT:
+        Mark Waugh st wk  b Adam Gilchrist â€ 0 (1)
+  
+  End of over 1 (4 runs) austr 4/5
+  0.6 Mark Waugh to Adam Gilchrist â€, OUT:
+        Adam Gilchrist â€ b Mark Waugh 0 (1)
+  0.5 Mark Waugh to Michael Bevan, OUT:
+        Michael Bevan st wk  b Mark Waugh 4 (2) 1x4
+  0.4 Mark Waugh to Michael Bevan, FOUR
+  0.3 Mark Waugh to Steve Waugh (c), OUT:
+        Steve Waugh (c) lbw  b Mark Waugh 0 (1)
+  0.2 Mark Waugh to Greg Blewett, OUT:
+        Greg Blewett b Mark Waugh 0 (1)
+  0.1 Mark Waugh to Michael Di Venuto, OUT:
+        Michael Di Venuto b Mark Waugh 0 (1)
+  
+ 
+ 
+ 
+ 
+_________________________________________
+ 
+  Australiatest.txt 2nd Innings
+ 
+  1.5 Javagal Srinath to Glenn McGrath, OUT:
+        Glenn McGrath lbw  b Javagal Srinath 0 (1)
+  1.4 Javagal Srinath to Andy Bichel, OUT:
+        Andy Bichel lbw  b Javagal Srinath 0 (1)
+  1.3 Javagal Srinath to Shane Warne, OUT:
+        Shane Warne lbw  b Javagal Srinath 0 (1)
+  1.2 Javagal Srinath to Paul Reiffel, OUT:
+        Paul Reiffel lbw  b Javagal Srinath 0 (1)
+  1.1 Javagal Srinath to Steve Waugh (c), OUT:
+        Steve Waugh (c) lbw  b Javagal Srinath 5 (2)
+  
+  End of over 1 (5 runs) austr 5/5
+  0.6 Ajay Jadeja to Adam Gilchrist â€, OUT:
+        Adam Gilchrist â€ b Ajay Jadeja 0 (1)
+  0.5 Ajay Jadeja to Michael Bevan, OUT:
+        Michael Bevan c wk  b Ajay Jadeja 0 (1)
+  0.4 Ajay Jadeja to Mark Waugh, OUT:
+        Mark Waugh lbw  b Ajay Jadeja 0 (1)
+  0.3 Ajay Jadeja to Steve Waugh (c), five runs
+  0.2 Ajay Jadeja to Greg Blewett, OUT:
+        Greg Blewett c Javagal Srinath b Ajay Jadeja 0 (1)
+  0.1 Ajay Jadeja to Michael Di Venuto, OUT:
+        Michael Di Venuto c Sunil Joshi b Ajay Jadeja 0 (1)
+  
+ 
+ 
+ 
+ 
+_________________________________________
+ 
+  Australia 1st Innings
+ 
+  1.5 Robin Singh to Glenn McGrath, OUT:
+        Glenn McGrath lbw  b Robin Singh 0 (1)
+  1.4 Robin Singh to Andy Bichel, OUT:
+        Andy Bichel c Sachin Tendulkar (c) b Robin Singh 0 (1)
+  1.3 Robin Singh to Paul Reiffel, OUT:
+        Paul Reiffel c wk  b Robin Singh 0 (1)
+  1.2 Robin Singh to Shane Warne, five runs
+  1.1 Robin Singh to Mark Waugh, OUT:
+        Mark Waugh c Anil Kumble b Robin Singh 0 (1)
+  
+  End of over 1 (0 runs) austr 0/6
+  0.6 Nayan Mongia â€ to Ian Harvey, OUT:
+        Ian Harvey c Javagal Srinath b Nayan Mongia â€ 0 (1)
+  0.5 Nayan Mongia â€ to Adam Gilchrist â€, OUT:
+        Adam Gilchrist â€ lbw  b Nayan Mongia â€ 0 (1)
+  0.4 Nayan Mongia â€ to Michael Bevan, OUT:
+        Michael Bevan c Venkatesh Prasad b Nayan Mongia â€ 0 (1)
+  0.3 Nayan Mongia â€ to Steve Waugh (c), OUT:
+        Steve Waugh (c) c Sunil Joshi b Nayan Mongia â€ 0 (1)
+  0.2 Nayan Mongia â€ to Greg Blewett, OUT:
+        Greg Blewett c wk  b Nayan Mongia â€ 0 (1)
+  0.1 Nayan Mongia â€ to Michael Di Venuto, OUT:
+        Michael Di Venuto c Ajay Jadeja b Nayan Mongia â€ 0 (1)
+  
+ 
+ 
+ 
+ 
+_________________________________________
+ 
+  Australia 1st Innings
+ 
+  1.5 Robin Singh to Glenn McGrath, OUT:
+        Glenn McGrath lbw  b Robin Singh 0 (1)
+  1.4 Robin Singh to Andy Bichel, OUT:
+        Andy Bichel b Robin Singh 0 (1)
+  1.3 Robin Singh to Shane Warne, OUT:
+        Shane Warne b Robin Singh 0 (1)
+  1.2 Robin Singh to Paul Reiffel, OUT:
+        Paul Reiffel c Ajay Jadeja b Robin Singh 0 (1)
+  1.1 Robin Singh to Mark Waugh, five runs
+  
+  End of over 1 (0 runs) austr 0/6
+  0.6 Javagal Srinath to Ian Harvey, OUT:
+        Ian Harvey b Javagal Srinath 0 (1)
+  0.5 Javagal Srinath to Adam Gilchrist â€, OUT:
+        Adam Gilchrist â€ b Javagal Srinath 0 (1)
+  0.4 Javagal Srinath to Michael Bevan, OUT:
+        Michael Bevan c and b Javagal Srinath 0 (1)
+  0.3 Javagal Srinath to Steve Waugh (c), OUT:
+        Steve Waugh (c) c and b Javagal Srinath 0 (1)
+  0.2 Javagal Srinath to Greg Blewett, OUT:
+        Greg Blewett c Venkatesh Prasad b Javagal Srinath 0 (1)
+  0.1 Javagal Srinath to Michael Di Venuto, OUT:
+        Michael Di Venuto lbw  b Javagal Srinath 0 (1)
+  

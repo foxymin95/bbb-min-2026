@@ -1,0 +1,26 @@
+
+austr                1st innings                                  R     B    4    6
+Michael Di Venuto    c Ajay Jadeja b Nayan Mongia â€              0     1    0    0
+Mark Waugh           c Anil Kumble b Robin Singh                  0     1    0    0
+Greg Blewett         c wk  b Nayan Mongia â€                      0     1    0    0
+Steve Waugh (c)      c Sunil Joshi b Nayan Mongia â€              0     1    0    0
+Michael Bevan        c Venkatesh Prasad b Nayan Mongia â€         0     1    0    0
+Adam Gilchrist â€    lbw  b Nayan Mongia â€                       0     1    0    0
+Ian Harvey           c Javagal Srinath b Nayan Mongia â€          0     1    0    0
+Paul Reiffel         c wk  b Robin Singh                          0     1    0    0
+Shane Warne          not out                                      5     1    0    0
+Andy Bichel          c Sachin Tendulkar (c) b Robin Singh         0     1    0    0
+Glenn McGrath        lbw  b Robin Singh                           0     1    0    0
+Extras:                                                           0
+Total                (all out 1.5 overs)                          5
+
+FOW: 1-0 (Michael Di Venuto, 0.1 ov), 2-0 (Greg Blewett, 0.2 ov),
+     3-0 (Steve Waugh (c), 0.3 ov), 4-0 (Michael Bevan, 0.4 ov),
+     5-0 (Adam Gilchrist â€, 0.5 ov), 6-0 (Ian Harvey, 0.6 ov),
+     7-0 (Mark Waugh, 1.1 ov), 8-5 (Paul Reiffel, 1.3 ov),
+     9-5 (Andy Bichel, 1.4 ov), 10-5 (Glenn McGrath, 1.5 ov).
+
+Bowling                  O     M     R     W
+
+Nayan Mongia â€          1     1     0     6
+Robin Singh            0.5     0     5     4

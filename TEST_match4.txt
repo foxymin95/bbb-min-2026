@@ -1,0 +1,47 @@
+Ball-by-Ball Commentary
+
+      Michael Di Venuto b Mark Waugh 0 (1)
+0.1 Mark Waugh to Michael Di Venuto, OUT:
+austr 0/1 , Partnership of 0
+Mark Waugh 0.1-0-0-1 (0nb, 0w)
+      Greg Blewett b Mark Waugh 0 (1)
+0.2 Mark Waugh to Greg Blewett, OUT:
+austr 0/2 , Partnership of 0
+Mark Waugh 0.2-0-0-2 (0nb, 0w)
+      Steve Waugh (c) lbw  b Mark Waugh 0 (1)
+0.3 Mark Waugh to Steve Waugh (c), OUT:
+austr 0/3 , Partnership of 0
+Mark Waugh 0.3-0-0-3 (0nb, 0w)
+0.4 Mark Waugh to Michael Bevan, FOUR
+      Michael Bevan st wk  b Mark Waugh 4 (2) 1x4
+0.5 Mark Waugh to Michael Bevan, OUT:
+austr 4/4 , Partnership of 4
+Mark Waugh 0.5-0-4-4 (0nb, 0w)
+      Adam Gilchrist â€ b Mark Waugh 0 (1)
+0.6 Mark Waugh to Adam Gilchrist â€, OUT:
+austr 4/5 , Partnership of 0
+Mark Waugh 1.0-0-4-5 (0nb, 0w)
+End of over 1 (4 runs) austr 4/5
+Mark Waugh 1-0-4-5 (0wd, 0nb)
+Mark Waugh 0* (0b 0x4 0x6) Ian Harvey 0* (0b 0x4 0x6)
+
+      Mark Waugh st wk  b Adam Gilchrist â€ 0 (1)
+1.1 Adam Gilchrist â€ to Mark Waugh, OUT:
+austr 4/6 , Partnership of 0
+Adam Gilchrist â€ 0.1-0-0-1 (0nb, 0w)
+      Paul Reiffel b Adam Gilchrist â€ 0 (1)
+1.2 Adam Gilchrist â€ to Paul Reiffel, OUT:
+austr 4/7 , Partnership of 0
+Adam Gilchrist â€ 0.2-0-0-2 (0nb, 0w)
+      Shane Warne c and b Adam Gilchrist â€ 0 (1)
+1.3 Adam Gilchrist â€ to Shane Warne, OUT:
+austr 4/8 , Partnership of 0
+Adam Gilchrist â€ 0.3-0-0-3 (0nb, 0w)
+      Andy Bichel c Greg Blewett b Adam Gilchrist â€ 0 (1)
+1.4 Adam Gilchrist â€ to Andy Bichel, OUT:
+austr 4/9 , Partnership of 0
+Adam Gilchrist â€ 0.4-0-0-4 (0nb, 0w)
+      Glenn McGrath b Adam Gilchrist â€ 0 (1)
+1.5 Adam Gilchrist â€ to Glenn McGrath, OUT:
+austr 4/10 , Partnership of 0
+Adam Gilchrist â€ 0.5-0-0-5 (0nb, 0w)

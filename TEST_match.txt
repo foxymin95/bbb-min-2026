@@ -1,0 +1,47 @@
+Ball-by-Ball Commentary
+
+      Michael Di Venuto lbw  b Javagal Srinath 0 (1)
+0.1 Javagal Srinath to Michael Di Venuto, OUT:
+austr 0/1 , Partnership of 0
+Javagal Srinath 0.1-0-0-1 (0nb, 0w)
+      Greg Blewett c Venkatesh Prasad b Javagal Srinath 0 (1)
+0.2 Javagal Srinath to Greg Blewett, OUT:
+austr 0/2 , Partnership of 0
+Javagal Srinath 0.2-0-0-2 (0nb, 0w)
+      Steve Waugh (c) c and b Javagal Srinath 0 (1)
+0.3 Javagal Srinath to Steve Waugh (c), OUT:
+austr 0/3 , Partnership of 0
+Javagal Srinath 0.3-0-0-3 (0nb, 0w)
+      Michael Bevan c and b Javagal Srinath 0 (1)
+0.4 Javagal Srinath to Michael Bevan, OUT:
+austr 0/4 , Partnership of 0
+Javagal Srinath 0.4-0-0-4 (0nb, 0w)
+      Adam Gilchrist â€ b Javagal Srinath 0 (1)
+0.5 Javagal Srinath to Adam Gilchrist â€, OUT:
+austr 0/5 , Partnership of 0
+Javagal Srinath 0.5-0-0-5 (0nb, 0w)
+      Ian Harvey b Javagal Srinath 0 (1)
+0.6 Javagal Srinath to Ian Harvey, OUT:
+austr 0/6 , Partnership of 0
+Javagal Srinath 1.0-0-0-6 (0nb, 0w)
+End of over 1 (0 runs) austr 0/6
+Javagal Srinath 1-1-0-6 (0wd, 0nb)
+Mark Waugh 0* (0b 0x4 0x6) Paul Reiffel 0* (0b 0x4 0x6)
+
+1.1 Robin Singh to Mark Waugh, five runs
+      Paul Reiffel c Ajay Jadeja b Robin Singh 0 (1)
+1.2 Robin Singh to Paul Reiffel, OUT:
+austr 5/7 , Partnership of 5
+Robin Singh 0.2-0-5-1 (0nb, 0w)
+      Shane Warne b Robin Singh 0 (1)
+1.3 Robin Singh to Shane Warne, OUT:
+austr 5/8 , Partnership of 0
+Robin Singh 0.3-0-5-2 (0nb, 0w)
+      Andy Bichel b Robin Singh 0 (1)
+1.4 Robin Singh to Andy Bichel, OUT:
+austr 5/9 , Partnership of 0
+Robin Singh 0.4-0-5-3 (0nb, 0w)
+      Glenn McGrath lbw  b Robin Singh 0 (1)
+1.5 Robin Singh to Glenn McGrath, OUT:
+austr 5/10 , Partnership of 0
+Robin Singh 0.5-0-5-4 (0nb, 0w)

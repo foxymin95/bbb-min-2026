@@ -1,0 +1,19 @@
+
+australia            innings                                      R     B    4    8
+*MJ Di Venuto        b A Symonds                                  0     1    0    0
++RJ Campbell         not out                                      0     0    0    0
+DR Martyn            b A Symonds                                  0     1    0    0
+AC Dale              b A Symonds                                  0     1    0    0
+A Symonds            absent hurt                                  -                
+IJ Harvey            absent                                       -                
+J Cox                absent hurt                                  -                
+DJ Saker             absent                                       -                
+Extras:                                                           0
+Total                (3 wickets, 0.3 overs)                       0
+
+FOW: 1-0 (*MJ Di Venuto, 0.1 ov), 2-0 (DR Martyn, 0.2 ov),
+     3-0 (AC Dale, 0.3 ov).
+
+Bowling                  O     M     R     W
+
+A Symonds              0.3     0     0     3

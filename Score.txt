@@ -1,0 +1,30 @@
+
+Sri Lanka            innings                                                 R     B    4    6
+ST Jayasuriya        c *Ramiz Raja             b Kabir Khan                 33    41    2    1
+MS Atapattu          run out                                                80   111    3    0
+PA de Silva          c Saqlain Mushtaq         b Aamer Sohail               34    44    1    0
+*A Ranatunga         c *Ramiz Raja             b Arshad Khan                28    40    1    0
+RS Mahanama          lbw                       b Shahid Afridi               3     5    0    0
++RS Kaluwitharana    lbw                       b Kabir Khan                  1     3    0    0
+RS Kalpage           run out                                                15    17    0    0
+HDPK Dharmasena      st +Moin Khan             b Saqlain Mushtaq            25    25    1    0
+WPUJC Vaas           run out                                                 0     1    0    0
+M Muralitharan       not out                                                 2     6    0    0
+KSC de Silva                                   b Aaqib Javed                 6     7    1    0
+Extras:              (lb 4, w 7, nb 1)                                      12
+Total                (all out 50.0 overs)                                  239
+
+FOW: 1-46 (Jayasuriya, 10.5 ov), 2-111 (PA de Silva, 23.1 ov),
+     3-160 (Ranatunga, 34.1 ov), 4-168 (Mahanama, 36.1 ov),
+     5-169 (Kaluwitharana, 37.1 ov), 6-199 (Kalpage, 42.4 ov),
+     7-209 (Atapattu, 44.4 ov), 8-216 (Vaas, 45.4 ov),
+     9-232 (Dharmasena, 48.0 ov), 10-239 (KSC de Silva, 49.6 ov).
+
+Bowling                  O     M     R     W
+
+Aaqib Javed              8     0    37     1 (1nb, 1w)
+Kabir Khan               8     1    49     2 (2w)
+Saqlain Mushtaq         10     0    38     1 (1w)
+Shahid Afridi            4     0    25     1 (1nb)
+Arshad Khan             10     0    48     1 (2w)
+Aamer Sohail            10     1    38     1

@@ -1,0 +1,19 @@
+
+australia            innings                                      R     B    4    8
+*MJ Di Venuto        retired hurt                                 0     0    0    0
++RJ Campbell         not out                                      0     0    0    0
+DR Martyn            lbw  b J Cox                                 0     1    0    0
+A Symonds            c +RJ Campbell b J Cox                       0     1    0    0
+IJ Harvey            c A Symonds b J Cox                          0     1    0    0
+AC Dale              b J Cox                                      0     1    0    0
+J Cox                absent hurt                                  -                
+DJ Saker             absent                                       -                
+Extras:                                                           0
+Total                (4 wickets, 0.4 overs)                       0
+
+FOW: 1-0 (DR Martyn, 0.1 ov), 2-0 (A Symonds, 0.2 ov),
+     3-0 (IJ Harvey, 0.3 ov), 4-0 (AC Dale, 0.4 ov).
+
+Bowling                  O     M     R     W
+
+J Cox                  0.4     0     0     4
